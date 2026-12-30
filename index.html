@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html><head>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Itim&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;height:100dvh;overflow:hidden;text-align:center;color:white;font-family:Itim,cursive;padding:16px;background:linear-gradient(rgba(0,0,30,.62),rgba(0,0,30,.62)),url(https://feeldreams.github.io/bangunan.jpg) center/cover fixed}
+#moon{width:116px;height:116px;margin:auto;background:#ddd;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 0 40px white;animation:g 2s infinite}
+@keyframes g{50%{transform:translateY(-7px)}}
+#moon img{width:96px}
+button{font-family:Itim;font-size:16px;padding:11px 22px;border:0;border-radius:99px;margin:20px;box-shadow:0 0 25px white}
+#p{font-size:15px;margin:0}
+#box{display:none;margin:14px auto 0;max-width:430px;padding:15px 16px 13px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.45);border-radius:22px;backdrop-filter:blur(10px);box-shadow:0 0 30px rgba(255,255,255,.25)}
+#t{font-size:13.5px;line-height:1.6;text-shadow:0 2px 10px black}
+#t:after{content:"|";margin-left:1px;animation:kedip .7s infinite}
+@keyframes kedip{50%{opacity:0}}
+#love{display:none;font-family:"Dancing Script",cursive;font-size:31px;line-height:1.2;color:#ffd9ec;text-shadow:0 0 18px #ff7eb6;margin-top:10px;animation:love 1.2s}
+@keyframes love{from{opacity:0;transform:scale(.7)}to{opacity:1;transform:scale(1)}}
+</style></head><body>
+<audio id="m" loop src="https://feeldreams.github.io/angelbabypart2.mp3"></audio>
+<div id="moon"><img src="https://feeldreams.github.io/bantal.gif"></div>
+<button id="b">sentuh di sini ya</button>
+<p id="p">ada pesan buat Sri Ardila</p>
+<div id="box"><div id="t"></div><div id="love">I LOVE YOU<br>SRI ARDILAA ❤️❤️</div></div>
+<script>
+var teks="Hai, Sri Ardila. Aku cuma mau bilang, aku bersyukur banget bisa punya kamu. Di antara banyaknya orang, ternyata semesta mempertemukan aku denganmu. Terima kasih sudah hadir, sudah mau bertahan, dan tetap di sini. Mungkin jalan kita tidak selalu mudah, tapi aku tidak mau menjalaninya sendirian. Ayo, kita melangkah bersama, pelan-pelan, saling menguatkan, saling menjaga. Sampai nanti kita sampai di kebahagiaan yang sesungguhnya.",i=0;
+function ketik(){
+if(i<=teks.length){
+t.textContent=teks.slice(0,i);i++;
+setTimeout(ketik,85);
+}else{
+love.style.display="block";
+}
+}
+b.onclick=function(){m.play();b.remove();p.remove();box.style.display="block";ketik();};
+</script></body></html>
